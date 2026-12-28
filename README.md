@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @catseye17
-- 👀 I’m interested in marine biology and programming languages
-- 🌱 I’m currently learning R and python
+- 👋 Hi, I’m Tanya
+- 👀 I’m interested in coral ecology, sea snails and programming languages
+- 🌱 I’m currently learning R
 
 
 <!---
